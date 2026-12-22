@@ -14,3 +14,11 @@ A reviewable M0 report exists (docs/M0_REPORT.md; AI-generated, not yet human-re
 ## Next owner decision
 
 D1–D14 accepted by the owner on 2026-12-22. Waiting for: human review of docs/M0_REPORT.md, the OpenAI decision, and the owner's separate explicit consent before M1/M1a. No implementation milestone begins automatically.
+
+## State note for agents (2026-12-22, public facts only)
+
+- Verified: DBSC is compiled for Linux in Chromium but off by default; no hardware unexportable-key provider for Linux at the revisions checked (R1 main @ 5b13a63, R2 tag 160.0.8195.60; see docs/SOURCES.md).
+- Not verified: DBSC behaviour in Brave on Linux (no tests run); installed Brave 1.101.67, DBSC-related work appears only in Nightly.
+- Hardware: both machines checked so far (the owner's two laptops) have only TPM 1.2, which is not suitable for the TPM 2.0 path. A TPM 2.0 test machine is still needed before M1a; the second Omarchy computer has not been checked.
+- Funding: no programme currently fits; the plan is to build a public track record first. Private funding notes are kept outside this repository; do not copy them here.
+- Rules: docs only, no code, no commits to main without a PR, no applications or terms accepted without the owner.
