@@ -3,7 +3,7 @@
 **Status:** Research / Architecture — Not production-ready. No production code was written.
 **Prepared by:** Linux Secret Guard agent (AI), for owner review. **Not yet human-reviewed.**
 **Date / research window:** 2026-12-21 (Europe/Warsaw), initial report and correction pass the same day (see [M0_REVIEW_AND_CORRECTIONS.md](M0_REVIEW_AND_CORRECTIONS.md)). Chromium revisions: R1 = main @ 5b13a6302c97 (162.0.8231.0), R2 = tag 160.0.8195.60; Brave B1 = Nightly 1.104.9, B2 = Release 1.101.67 (definitions in [SOURCES.md](SOURCES.md)).
-**Repository state:** local git, branch `m0/research-report` on top of baseline commit `148b99f` ("supplied foundation v1.2, unchanged"). Not pushed; no GitHub repository was created. The correction pass is **uncommitted** (working tree only).
+**Repository state (updated 2026-12-22):** public repository https://github.com/gelu22/linux-secret-guard, `main` protected (PR required). This report was written before publication; its text otherwise reflects the 2026-12-21 research state.
 **Reading note:** M0 documents are AI-generated and need independent human review; every decision in DECISIONS_REQUIRED.md awaits the owner.
 Labels: [F] fact (source ID in [SOURCES.md](SOURCES.md)), [A] assumption, [H] hypothesis (test ID), [Q] open question.
 
