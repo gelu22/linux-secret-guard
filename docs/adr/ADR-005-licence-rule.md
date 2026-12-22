@@ -1,6 +1,6 @@
 # ADR-005 — Licence rule: own code vs. Chromium/Brave-derived code
 
-Status: **ACCEPTED, conditional** by the owner on 2026-12-22 (relayed via the owner's chat; recorded by the agent). The LICENSE (official Apache-2.0 text) and NOTICE files were added locally the same day; the condition below still applies to every future patch set.
+Status: **ACCEPTED, conditional** by the owner on 2026-12-22 (relayed via the owner's chat; recorded by the agent). The LICENSE (official Apache-2.0 text) and NOTICE files are published; the condition below still applies to every future patch set.
 
 ## Context
 Recommended licence for LSG-original code: Apache-2.0 (the README calls it "proposed"). Chromium code carries its own (BSD-style) licence and notices; brave-core is MPL-2.0 (S30/S08). A patch's licence depends on what it modifies and copies.

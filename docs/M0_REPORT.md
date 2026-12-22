@@ -4,7 +4,7 @@
 **Prepared by:** Linux Secret Guard agent (AI), for owner review. **Not yet human-reviewed.**
 **Date / research window:** 2026-12-21 (Europe/Warsaw), initial report and correction pass the same day (see [M0_REVIEW_AND_CORRECTIONS.md](M0_REVIEW_AND_CORRECTIONS.md)). Chromium revisions: R1 = main @ 5b13a6302c97 (162.0.8231.0), R2 = tag 160.0.8195.60; Brave B1 = Nightly 1.104.9, B2 = Release 1.101.67 (definitions in [SOURCES.md](SOURCES.md)).
 **Repository state (updated 2026-12-22):** public repository https://github.com/gelu22/linux-secret-guard, `main` protected (PR required). This report was written before publication; its text otherwise reflects the 2026-12-21 research state.
-**Reading note:** M0 documents are AI-generated and need independent human review; every decision in DECISIONS_REQUIRED.md awaits the owner.
+**Reading note:** M0 documents are AI-generated and need independent human review. D1–D14 were accepted by the owner on 2026-12-22; M1 and M1a still need separate consent.
 Labels: [F] fact (source ID in [SOURCES.md](SOURCES.md)), [A] assumption, [H] hypothesis (test ID), [Q] open question.
 
 ## 1. Executive conclusion
@@ -119,11 +119,11 @@ Contradictions/ambiguities found in the supplied files (WP0):
 - Real-world DBSC adoption by sites and typical cookie lifetimes not sourced [Q].
 - Real PQC TPM hardware availability unknown [Q]; FIPS 203/204 errata pending (S23).
 - All documents are AI-generated and unreviewed by a human or an independent security reviewer.
-- Publication prerequisites (state 2026-12-22): LICENSE, NOTICE, CODE_OF_CONDUCT.md, SECURITY.md and CODEOWNERS now exist locally; still open: enabling private vulnerability reporting, branch protection, CI, push (owner). See M0_REVIEW_AND_CORRECTIONS.md §6.
+- Publication (state 2026-12-22): the repository is public; LICENSE, NOTICE, CODE_OF_CONDUCT.md, SECURITY.md and CODEOWNERS are published; private vulnerability reporting is enabled; ruleset `protect-main` requires a pull request. CI is not enabled. Remaining branch-protection proposals are in OSS_GOVERNANCE.md §2.
 
 ## 16. Decisions required from the owner
 
-See [DECISIONS_REQUIRED.md](DECISIONS_REQUIRED.md) (D1–D14). Most important: D3 scope, D4 hypothesis, D5 TPM 2.0 device, D10 NLnet, D1/D2 before publishing.
+See [DECISIONS_REQUIRED.md](DECISIONS_REQUIRED.md) (D1–D14). D1–D14 were accepted on 2026-12-22. D1 and D2 are done as publication decisions. Still waiting: independent human review, the OpenAI decision, and separate consent before M1/M1a.
 
 ## 17. Review and corrections
 

@@ -68,7 +68,9 @@ Files located (not assumed): README.md, PROJECT_STATUS.md, AGENTS.md, CONTRIBUTI
 - **Scope contradiction noted:** the foundation mentions Rust where justified, but the integration point is C++ in Chromium (M0_REPORT §14 item 7).
 - **Unjustified claims removed/qualified:** "not present on Linux", "one major behind", broad ADR-005 licence claim, the claim that the extension question was settled by the network-service architecture.
 
-## 6. Publication readiness (not published)
+## 6. Publication readiness (not published at review time)
+
+Later state, 2026-12-22: the owner published the repository. LICENSE, NOTICE, CODEOWNERS, CODE_OF_CONDUCT.md and SECURITY.md are published; private vulnerability reporting is enabled; ruleset `protect-main` is applied. CI is still absent. Current checklist: [OSS_GOVERNANCE.md](OSS_GOVERNANCE.md) §2a.
 
 | Item | State |
 |---|---|
@@ -95,7 +97,7 @@ Files located (not assumed): README.md, PROJECT_STATUS.md, AGENTS.md, CONTRIBUTI
 
 ## 8. Is M0 ready for approval?
 
-**Ready for owner review as a documentation/research package — not ready to be approved as proof of feasibility.** Reasons: nothing was tested; Brave's Linux DBSC behaviour is unverified; the hybrid architecture is a hypothesis; documents are AI-generated and not independently reviewed; publication prerequisites are missing; D1–D14 are undecided. Approval of M0 should be limited to "the research baseline and its stated uncertainties are accepted" — which only the owner can decide.
+**Ready for owner review as a documentation/research package — not ready to be approved as proof of feasibility.** Reasons at review time: nothing was tested; Brave's Linux DBSC behaviour is unverified; the hybrid architecture is a hypothesis; documents are AI-generated and not independently reviewed; publication prerequisites were missing; D1–D14 were undecided. Later state, 2026-12-22: D1–D14 were accepted and the repository was published; independent human review is still pending. Approval of M0 should be limited to "the research baseline and its stated uncertainties are accepted" — which only the owner can decide.
 
 ## 9. What must hold before M1a (M1a is not approved and not started)
 
@@ -110,7 +112,7 @@ Files located (not assumed): README.md, PROJECT_STATUS.md, AGENTS.md, CONTRIBUTI
 
 ## 10. Checks run on the documents
 
-Relative links resolve; code fences balanced; no GitHub handle, e-mail address or token in repo files; no source-code files added (Markdown only); changes are uncommitted in the working tree on branch `m0/research-report`. Results are in the final report to the owner's agent.
+Relative links resolve; code fences balanced; no GitHub handle, e-mail address or token in repo files; no source-code files added (Markdown only); at that correction pass, changes were uncommitted in the working tree on branch `m0/research-report`. Results are in the final report to the owner's agent.
 
 ## 11a. Finalization pass (second correction, 2026-12-21)
 
