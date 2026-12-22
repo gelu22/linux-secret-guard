@@ -11,6 +11,10 @@
 
 A reviewable M0 report exists (docs/M0_REPORT.md; AI-generated, not yet human-reviewed; corrected 2026-12-21, see docs/M0_REVIEW_AND_CORRECTIONS.md). Status: Research / Architecture — Not production-ready. M1 and M1a have not started; they need separate owner consent.
 
+## Handoff
+
+Current handoff and next steps for the leading agent: NEXT.md.
+
 ## Next owner decision
 
 D1–D14 accepted by the owner on 2026-12-22. Waiting for: human review of docs/M0_REPORT.md, the OpenAI decision, and the owner's separate explicit consent before M1/M1a. No implementation milestone begins automatically.
