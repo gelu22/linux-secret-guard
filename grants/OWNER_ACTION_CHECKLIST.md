@@ -1,18 +1,18 @@
 # Owner-only funding action checklist (updated after M0 correction, 2026-12-21)
 
-**Keep this file free of personal data. Do not commit personal details, account emails, handles, phone numbers, application screenshots, form answers or authentication information.** Private notes belong in `grants/private/` (git-ignored). Nothing in this checklist has been done by an agent: **no application was submitted, no terms accepted, no OAuth scope granted, no personal data entered.**
+**Keep this file free of personal data. Do not commit personal details, account emails, handles, phone numbers, application screenshots, form answers or authentication information.** Private notes belong in `grants/private/` (git-ignored). No application was submitted, no terms accepted and no personal data entered by an agent; the owner submitted the OpenAI application personally.
 
 ## Before any application
 
 - [x] D1–D14 accepted by the owner on 2026-12-22 (docs/DECISIONS_REQUIRED.md).
-- [x] LICENSE (official Apache-2.0 text) and NOTICE added locally (uncommitted).
-- [x] CODE_OF_CONDUCT.md (Contributor Covenant 2.1) and SECURITY.md (private vulnerability reporting, no e-mail) added locally.
+- [x] LICENSE (official Apache-2.0 text) and NOTICE added and published in the initial commit (2026-12-22).
+- [x] CODE_OF_CONDUCT.md (Contributor Covenant 2.1) and SECURITY.md (private vulnerability reporting, no e-mail) added and published in the initial commit (2026-12-22).
 - [x] .github/CODEOWNERS: real owner handle set; reviewer line commented out (D13 confirmed by the owner 2026-12-22).
 - [x] Stale root files Archiwizuj.zip and m0_bundle.txt removed.
-- [ ] Enable GitHub **private vulnerability reporting** in the repository settings (owner, manual).
-- [ ] Commit and push the cleaned branch as main of a public repository with the status label "Research / Architecture — Not production-ready" (owner; **not done**).
-- [ ] Apply the branch ruleset, variant (a): owner bypass for documentation-only PRs only (owner; **not done**).
-- [ ] Then apply to OpenAI Codex for Open Source yourself (D12) after personally reading the current terms; **not done, nothing submitted**.
+- [x] GitHub **private vulnerability reporting** enabled (2026-12-22).
+- [x] Cleaned branch pushed as main of the public repository, status label "Research / Architecture — Not production-ready" (2026-12-22).
+- [x] Branch ruleset applied (2026-12-22): PR required, no deletion or force-push on main, admin bypass via PR only. Add an independent-reviewer requirement when code appears.
+- [x] Owner applied to OpenAI Codex for Open Source personally (2026-12-22). Result unknown; record date and response in `grants/private/` (git-ignored).
 - [ ] Make the GitHub profile you will use public (only if comfortable) and confirm it is the intended account (D13).
 - [ ] Do not claim adoption, users, external maintainers, merged external PRs or releases: none exist today.
 - [ ] Re-read each programme's current terms on the day you apply (pages change; last checked by the agent 2026-12-21).

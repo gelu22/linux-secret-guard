@@ -5,7 +5,7 @@
 **Security audit:** not performed.  
 **Supported distributions/browsers:** none yet.  
 **Security guarantee:** none; this repository is not a security product.
-**Pre-publication files (2026-12-22, local, uncommitted):** LICENSE, NOTICE, CODE_OF_CONDUCT.md, SECURITY.md, CODEOWNERS. Not yet done: private vulnerability reporting, branch protection, push/publication.
+**Publication (2026-12-22):** public repository, `main` protected by a ruleset (PR required), private vulnerability reporting enabled, LICENSE/NOTICE/CODE_OF_CONDUCT/SECURITY/CODEOWNERS published. Owner applied to OpenAI Codex for Open Source; result pending. No other funding application submitted.
 
 ## Milestone 0 report
 
@@ -13,4 +13,4 @@ A reviewable M0 report exists (docs/M0_REPORT.md; AI-generated, not yet human-re
 
 ## Next owner decision
 
-Review docs/M0_REPORT.md and answer docs/DECISIONS_REQUIRED.md. No implementation milestone begins automatically.
+D1–D14 accepted by the owner on 2026-12-22. Waiting for: human review of docs/M0_REPORT.md, the OpenAI decision, and the owner's separate explicit consent before M1/M1a. No implementation milestone begins automatically.
