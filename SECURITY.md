@@ -12,9 +12,9 @@ Linux Secret Guard is a research/architecture project and is not production-read
 
 ## Reporting a vulnerability
 
-Use **GitHub private vulnerability reporting** for this repository (Security tab → "Report a vulnerability"). The repository owner enables this in the repository settings. Do not publish exploitable vulnerabilities in public issues; do not place private reports, exploit code or sensitive system data in public commits.
+Use **GitHub private vulnerability reporting** for this repository (Security tab → "Report a vulnerability"). This channel is enabled. Do not publish exploitable vulnerabilities in public issues; do not place private reports, exploit code or sensitive system data in public commits.
 
-If private reporting is not yet enabled when you read this, open a GitHub Issue that contains **no technical details** and only asks for a private channel. No e-mail address or other contact is published here.
+If private reporting is unavailable when you read this, open a GitHub Issue that contains **no technical details** and only asks for a private channel. No e-mail address or other contact is published here.
 
 ## What to include
 

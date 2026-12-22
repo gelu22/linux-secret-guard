@@ -11,7 +11,7 @@ Public facts only. Never put personal data, private funding notes, tokens or for
 - Phase: Milestone 0, Research / Architecture, not production-ready. D1–D14 accepted by the owner on 2026-12-22. M1 and M1a are NOT started.
 - Verified: DBSC is compiled for Linux in Chromium but off by default; no hardware key provider for Linux at the checked revisions, including R3 main @ 50eb108 (docs/SOURCES.md). Unmerged Chromium Gerrit CLs 8871204–8871206 propose a `/dev/tpmrm0` provider; they are not in main.
 - Lab host: desktop `tomek-omarchy` only. The HP laptop has TPM 1.2 and is not used for continuation work.
-- Hardware (desktop, 2026-12-22): TPM 2.0, manufacturer AMD in udev; `/dev/tpmrm0` is `root:tss` 0660; user not in empty group `tss`; unprivileged open denied; tpm2-tools installed; tpm2-abrmd absent; Brave 159.1.101.67.
+- Hardware (desktop, 2026-12-22): TPM 2.0, manufacturer AMD in udev; `/dev/tpmrm0` is `root:tss` 0660; user not in empty group `tss`; unprivileged open denied; tpm2-tools installed; tpm2-abrmd absent; Brave 159.1.101.67. Adding the user to `tss` would give TPM access to every process of that user, including malware (THREAT_MODEL.md T08); that is a threat-model risk, not a target solution.
 - Software keys: only as a possible DBSC test aid, not a protection path.
 - Not verified: DBSC in Brave on Linux; TPM use after a permission change.
 - Owner applied personally to OpenAI Codex for Open Source on 2026-12-22; no answer yet. No other funding application. Funding plan is private and outside the repo.
