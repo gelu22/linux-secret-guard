@@ -24,17 +24,17 @@ Source: https://openai.com/form/codex-for-oss/ and https://developers.openai.com
 Verified programme facts: rolling review; for maintainers of active OSS projects with meaningful usage, broad adoption or clear ecosystem importance; reviewed signals include usage, ecosystem importance, evidence of active maintenance (PR review, issue triage, releases); benefits: 6 months ChatGPT Pro with Codex, conditional Codex Security (core maintainers with write access, case by case), API credits for qualifying workflows (no guaranteed amount); projects that do not fit the criteria may still apply and explain; by applying you accept the programme terms.
 **Not verified:** the exact form fields and the programme terms document (the form page was not readable by the agent's fetch tool; re-fetched 2026-12-21 with identical content). The earlier note that it asks for name, ChatGPT email, profile URL, repo URL and maintainer role comes from the foundation notes, not from the agent's own reading.
 
-Truthful facts you may use (all must be re-verified by you): the project is a research/architecture-stage open-source security project; it has a documented threat model, a source-backed ecosystem audit, a test plan and a first-use-case decision (this M0 branch, AI-assisted, not yet human-reviewed); it has **no** users, dependents, downloads, contributors or releases; the relevant gap found: Chromium has no Linux hardware unexportable-key provider (at the revisions checked) and DBSC is off by default on Linux, although experimentally available (docs/SOURCES.md C1–C4). Recommended timing: after the owner has published a clean M0 repository, with an honest research-stage status; API credits are not guaranteed funding; no application was prepared or submitted.
+Truthful facts you may use (all must be re-verified by you): the project is a research/architecture-stage open-source security project; it has a documented threat model, a source-backed ecosystem audit, a test plan and a first-use-case decision (this M0 branch, AI-assisted, not yet human-reviewed); it has **no** users, dependents, downloads, contributors or releases; the relevant gap found: Chromium has no Linux hardware unexportable-key provider (at the revisions checked) and DBSC is off by default on Linux, although experimentally available (docs/SOURCES.md C1–C4). Recommended timing: after the owner has published a clean M0 repository, with an honest research-stage status; API credits are not guaranteed funding; the owner submitted the application personally on 2026-12-22 (result pending).
 
-- [ ] Open the official form yourself (or give explicit, current approval for an exact submission).
-- [ ] Use the email associated with your ChatGPT account (do not store it here).
-- [ ] Select "primary maintainer" only if accurate.
-- [ ] Review the programme terms; submit personally.
+- [x] Open the official form yourself (or give explicit, current approval for an exact submission). (done by the owner, 2026-12-22)
+- [x] Use the email associated with your ChatGPT account (do not store it here). (done by the owner, 2026-12-22)
+- [x] Select "primary maintainer" only if accurate. (done by the owner, 2026-12-22)
+- [x] Review the programme terms; submit personally. (done by the owner, 2026-12-22)
 - [ ] Record date and response outside the public repo; do not assume acceptance or API credits.
 
 ## OpenAI Codex for Open Source — verified facts for the form's description field
 
-Use only if still true on the day you apply; verify each item yourself against the repository you publish. Contains no personal data and no metrics beyond what exists. Not submitted by any agent.
+Use only if still true on the day you apply; verify each item yourself against the repository you publish. Contains no personal data and no metrics beyond what exists. Not submitted by any agent (the owner submitted the form personally).
 
 1. Linux Secret Guard (LSG) is a **research / architecture-stage** open-source security project. Status in the repository: "Research / Architecture — Not production-ready". There is **no implementation, no released software and no test results** yet.
 2. Goal: reduce credential theft and unauthorised credential use by malware running with ordinary Linux user privileges; the first focus is hardware-backed device-bound session keys (DBSC) for Chromium/Brave on Linux.
