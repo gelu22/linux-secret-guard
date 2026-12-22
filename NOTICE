@@ -1,0 +1,5 @@
+Linux Secret Guard
+Copyright 2026 Linux Secret Guard contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Code derived from, copied from or patching Chromium or Brave files keeps the licence and notices of those projects (see docs/adr/ADR-005-licence-rule.md).

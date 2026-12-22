@@ -1,0 +1,31 @@
+# Governance
+
+## Ownership
+
+The project founder is the product owner and retains final authority over project scope, security claims, architecture changes, releases and repository permissions.
+
+## Roles
+
+- **Owner:** project direction, final approval and GitHub organization administration.
+- **Maintainer:** reviews code and documentation within assigned areas.
+- **Security reviewer:** independently challenges threat assumptions and security-sensitive changes.
+- **Contributor:** submits issues and pull requests.
+- **AI agent:** produces proposed research or changes under a human-controlled task; never self-approves, merges or releases.
+
+## Repository controls
+
+- Protect the default branch.
+- Require pull requests and CI checks.
+- Use CODEOWNERS for security-sensitive areas.
+- Require an independent reviewer for cryptography, authorization, process isolation and release tooling.
+- Use least-privilege GitHub Actions permissions.
+- Keep signing keys, OAuth tokens, API keys and grant application data out of the repository.
+- Do not allow first-time contributors to access release secrets.
+
+## Decision process
+
+Architecture changes require an ADR. The owner accepts or rejects the ADR after review. Security-sensitive changes require tests and independent review. An AI agent cannot be the sole author and approver of a security-sensitive change.
+
+## Community
+
+Invite experts through concrete, bounded research issues. Do not grant administrative access as a condition of participation. Publish known limitations and the security review status honestly.

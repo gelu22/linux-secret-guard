@@ -1,0 +1,25 @@
+# Build outputs
+/target/
+/build/
+/dist/
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+
+# Personal grant records — never publish
+/grants/private/
+/grants/*PERSONAL*
+/grants/*APPLICATION-DRAFT*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp

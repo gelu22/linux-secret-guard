@@ -1,0 +1,10 @@
+# Code owner for the whole repository (owner's public GitHub handle, confirmed by the owner on 2026-12-22).
+* @gelu22
+/docs/SECURITY_INVARIANTS.md @gelu22
+/docs/THREAT_MODEL.md @gelu22
+/docs/CRYPTOGRAPHY.md @gelu22
+# Independent security reviewer: none yet. Add a real GitHub account to the paths above when one exists
+# (a non-existent account makes GitHub report a CODEOWNERS syntax error). Placeholder kept as a comment:
+# /docs/SECURITY_INVARIANTS.md @gelu22 @SECURITY_REVIEWER
+# /docs/THREAT_MODEL.md @gelu22 @SECURITY_REVIEWER
+# /docs/CRYPTOGRAPHY.md @gelu22 @SECURITY_REVIEWER
