@@ -1,6 +1,6 @@
 # Primary sources and claims register
 
-Status: Research / Architecture — Not production-ready. Revised 2026-12-21 (correction pass). Sources in S01–S41 were opened on **2026-12-21** (verification date; Europe/Warsaw). Sources S42–S51 and claims C24–C33 were opened on **2026-12-22**. Re-check before any implementation or funding decision.
+Status: Research / Architecture — Not production-ready. Revised 2026-12-21 (correction pass). Sources in S01–S41 were opened on **2026-12-21** (verification date; Europe/Warsaw). Sources S42–S52 and claims C24–C34 were opened on **2026-12-22**. Re-check before any implementation or funding decision.
 
 Evidence labels: **[F]** confirmed fact (read directly in the cited primary source); **[A]** assumption; **[H]** hypothesis (needs an experiment — test ID given); **[Q]** open question. Confidence: **High** = read in source code/official text at the stated revision; **Medium** = read in code but behaviour not executed, or inferred across files; **Low** = indirect.
 
@@ -77,10 +77,11 @@ Browser version, release channel and Chromium revision are three separate attrib
 | S49 | tpm2-abrmd README | https://github.com/tpm2-software/tpm2-abrmd/blob/4e8ca0945d8674fbf306b53326010c0ef21b93da/README.md | A1; read 2026-12-22 | in-kernel RM vs userspace daemon |
 | S50 | HP laptop used for this session, read-only local probe | local, not a URL | 2026-12-22 | TPM 1.2; no `/dev/tpmrm0`; `/dev/tpm0` owner `tss`, group `root`, mode 0660; current user not in group `tss`; `tpm2-abrmd` not installed; installed udev file `/usr/lib/udev/rules.d/60-tpm-udev.rules` matches S48 |
 | S51 | Chromium `crypto/unexportable_key.h` | https://chromium.googlesource.com/chromium/src/+/50eb10821f3dbb5c547307f6aedfe65e5c3afaaa/crypto/unexportable_key.h | R3; read 2026-12-22 | supported-platform comment lists Windows and Apple only, lines 36–41 |
+| S52 | Desktop `tomek-omarchy`, read-only unprivileged probe | local, not a URL | 2026-12-22 | TPM 2.0; `/dev/tpm0` `tss:root` 0660; `/dev/tpmrm0` `root:tss` 0660; user not in `tss`; unprivileged open and `tpm2_getcap` denied; udev rules match S48; `tpm2-abrmd` absent; Brave `159.1.101.67` |
 
 ## 3. Claims register (important findings)
 
-Columns: claim · source/link/revision · verified · confidence · status. C1–C23 verified 2026-12-21. C24–C33 verified 2026-12-22.
+Columns: claim · source/link/revision · verified · confidence · status. C1–C23 verified 2026-12-21. C24–C34 verified 2026-12-22.
 
 | # | Claim | Source (rev) | Confidence | Status |
 |---|---|---|---|---|
@@ -115,8 +116,9 @@ Columns: claim · source/link/revision · verified · confidence · status. C1�
 | C29 | CL 8871205 patch set 2: `GetUnexportableKeyProvider()` on Linux would call `GetUnexportableKeyProviderLinuxTpm()`. That function returns `nullptr` unless `kUnexportableKeyProviderLinuxTpm` is enabled (**disabled by default**) and `is_tpmrm_available()` is true. Availability is a read/write open of `/dev/tpmrm0`. The backend opens that node directly; the files read do not mention tpm2-tss, tpm2-abrmd, or the `tss` group. Signing support in the CL is ECDSA P-256. `IsHardwareBacked()` returns true | S46, G2 files `crypto/unexportable_key.cc`, `crypto/unexportable_key_linux_tpm.cc` lines 28–29 and 219–227, `crypto/linux_tpm.rs` lines 24–27 and 272–280 | High (source read; CL not built or run) | **[F]** for the CL text; runtime behaviour **[Q]** |
 | C30 | CL 8871206 patch set 2: on Linux, if `kUnexportableKeyProviderLinuxTpm` is enabled, the DBSC task manager tries `GetUnexportableKeyProvider()` first and falls back to the software manual-testing provider only if that returns null and the software flag is on | S46, G3 `unexportable_key_task_manager.cc` lines 92–114 | High (source read; not run) | **[F]** for the CL text |
 | C31 | Kernel `tpmrm_open` allocates a per-open `tpm_space`. tpm2-tss `tcti-device` tries `/dev/tpmrm0`, then `/dev/tpm0`, then `/dev/tcm0`. With a null TCTI config the loader tries `libtss2-tcti-tabrmd.so` before the device nodes. tpm2-abrmd README: the userspace RM exists for kernels before the in-kernel RM (Linux 4.12) and for other OS; both isolate connections; the in-kernel RM does not do session ungapping | S47; S48 `tcti-device.c` lines 60–65, `tcti.md` lines 94–97; S49 | High | **[F]** |
-| C32 | tpm2-tss `dist/tpm-udev.rules`: `/dev/tpm[0-9]*` is owned by user `tss`, mode 0660; `/dev/tpmrm[0-9]*` has `GROUP="tss"`, mode 0660. The comment states that group members can access tpmrm devices. The same rule text is installed on the HP laptop as `/usr/lib/udev/rules.d/60-tpm-udev.rules` | S48; S50 | High | **[F]** for the rule text and the laptop file; **not** re-checked on the TPM 2.0 desktop in this pass |
-| C33 | On the HP laptop used for this session (2026-12-22): `tpm_version_major` = 1; `/dev/tpmrm0` is absent; `/dev/tpm0` is `tss:root` mode 0660; the current user is not in group `tss`; `tpm2-abrmd` is not installed. A TPM 2.0 provider path cannot run on this laptop | S50 | High (observed) | **[F]** for this laptop. Desktop TPM 2.0 facts remain those already recorded in PROJECT_STATUS.md from earlier owner probes; this pass did not re-probe the desktop |
+| C32 | tpm2-tss `dist/tpm-udev.rules`: `/dev/tpm[0-9]*` is owned by user `tss`, mode 0660; `/dev/tpmrm[0-9]*` has `GROUP="tss"`, mode 0660. The comment states that group members can access tpmrm devices. The same rule text is installed on the HP laptop and on desktop `tomek-omarchy` as `/usr/lib/udev/rules.d/60-tpm-udev.rules` | S48; S50; S52 | High | **[F]** |
+| C33 | On the HP laptop (2026-12-22): `tpm_version_major` = 1; `/dev/tpmrm0` is absent; `/dev/tpm0` is `tss:root` mode 0660; the current user is not in group `tss`; `tpm2-abrmd` is not installed. A TPM 2.0 provider path cannot run on this laptop | S50 | High (observed) | **[F]** |
+| C34 | On desktop `tomek-omarchy` (2026-12-22, unprivileged): hostname is `tomek-omarchy`; `tpm_version_major` = 2; `udevadm` reports `ID_TPM2_MANUFACTURER=AMD`; `/dev/tpm0` is `tss:root` 0660; `/dev/tpmrm0` is `root:tss` 0660; group `tss` has no members; the current user is not in `tss`; opening either device node read-only or read/write fails with errno 13; unprivileged `tpm2_getcap properties-fixed` fails because `/dev/tpmrm0` and `/dev/tpm0` return Permission denied; `tpm2-tss` 4.2.2s-2 and `tpm2-tools` 5.8-2 are installed; `tpm2-abrmd` is not installed; Brave reports `Brave Browser 159.1.101.67` | S52 | High (observed) | **[F]** as configured today, the ordinary user cannot open the TPM. Adding the user to `tss` was **not** done |
 
 ## 4. What is NOT confirmed (do not state as fact)
 
@@ -124,8 +126,8 @@ Columns: claim · source/link/revision · verified · confidence · status. C1�
 - Whether the Linux release channel of the lab Brave is "Release" (C16).
 - Whether CL 8871204/8871205/8871206 will land, change, or be abandoned.
 - Whether a browser process on Linux can open `/dev/tpmrm0` under Chromium's Linux sandbox.
-- Whether the TPM 2.0 desktop currently applies the tpm2-tss udev rules, and whether its `/dev/tpmrm0` ownership matches those rules. Earlier PROJECT_STATUS.md notes record that node as root-owned; that was not re-probed in this pass.
-- Whether Linux software can use that desktop TPM for browser session keys without root, as configured today.
+- Whether adding the desktop user to group `tss` would be sufficient for a future browser TPM provider, including under Chromium's Linux sandbox.
+- Whether Linux software can use that desktop TPM for browser session keys after a permission change. As configured on 2026-12-22, unprivileged open is denied (C34).
 - Whether the Linux network-service sandbox can reach a TPM (moot for the browser-process path; not studied).
 - Hardware availability of TPM v185 PQC (no primary source found).
 
